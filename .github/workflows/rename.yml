@@ -1,5 +1,5 @@
 name: Rename LINKGUARD file
-on: push
+on: [push, workflow_dispatch]
 permissions:
   contents: write
 jobs:
